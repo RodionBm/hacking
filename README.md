@@ -3,7 +3,7 @@
 A one-page educational website that explains what hacking is, the most common
 attack techniques, and how individuals and organizations can defend against them.
 
-🔗 **Live site:** https://rodionbm.github.io/hacking/
+**Live site:** https://rodionbm.github.io/hacking/
 
 ## What's on the page
 
