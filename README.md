@@ -21,12 +21,15 @@ attack techniques, and how individuals and organizations can defend against them
 ## Features
 
 - Single static page: plain HTML, CSS and JavaScript, no build step or dependencies.
+- Dark "terminal" design: sticky navigation, full-screen hero, attack techniques
+  and defenses shown as responsive card grids, and a side-by-side ECCC map.
+  Works on phones, tablets and desktops.
 - **Read Aloud** button that reads the page text using the browser's built-in
   Web Speech API (`speechSynthesis`), with pause and resume. The text is spoken
   sentence by sentence, so long pages are not cut off, and the button is hidden
   in browsers without speech support.
-- Navigation bar with links that scroll smoothly to each section.
-- Illustrated sections; all images are in [`images/`](images/).
+- Navigation bar and quick links that scroll smoothly to each section.
+- Illustrated cards; all images are in [`images/`](images/).
 
 ## Run it locally
 
